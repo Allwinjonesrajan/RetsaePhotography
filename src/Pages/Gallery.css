@@ -1,0 +1,11 @@
+.video-grid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: 1fr; /* 1 per row on small/medium devices */
+}
+
+@media (min-width: 992px) {
+  .video-grid {
+    grid-template-columns: 1fr 1fr; /* 2 per row on large devices */
+  }
+}
